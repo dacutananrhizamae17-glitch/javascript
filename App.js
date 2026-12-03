@@ -1,5 +1,5 @@
 // Activity 5: Fetching External Data
-// Melben Belano - BSSIT 3A, Northwest Samar State University
+// Dacutanan, Rhiza Mae - BSIT 3A, Northwest Samar State University
 //
 // Fetches quotes from the free DummyJSON API and shows them as
 // "practice lines" for calligraphy.
