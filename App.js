@@ -1,7 +1,6 @@
 // Activity 5: Fetching External Data
 // Dacutanan, Rhiza Mae - BSIT 3A, Northwest Samar State University
-//
-// "practice lines" for calligraphy.
+
 
 import React, { useEffect, useState } from 'react';
 import {
