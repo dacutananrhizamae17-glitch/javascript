@@ -1,5 +1,6 @@
 // Activity 5: Fetching External Data
-// Dacutanan, Rhiza Mae - BSIT 3A, Northwest Samar State University
+// Dacutanan, Rhiza Mae J. 
+// BSIT 3A, Northwest Samar State University
 
 
 import React, { useEffect, useState } from 'react';
