@@ -103,7 +103,7 @@ export default function App() {
 
         {!loading && !error && (
           <Text style={styles.footer}>
-            Melben Belano, BSSIT 3A, Northwest Samar State University
+            rhiza mae dacutanan, BSSIT 3A, Northwest Samar State University
           </Text>
         )}
       </ScrollView>
